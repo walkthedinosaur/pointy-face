@@ -1,4 +1,4 @@
-/* Pointy Nose – moorland look: heather ink, collar teal, fawn. Bricolage Grotesque + Figtree. */
+/* Pointy Face – moorland look: heather ink, collar teal, fawn. Bricolage Grotesque + Figtree. */
 :root{--ink:#2a2033;--soft:#5d5368;--paper:#f3f3f7;--card:#fff;--line:#dcd9e4;--teal:#0f5f5b;--teal2:#d5e9e6;--fawn:#f0d9b5;--heather:#7b4a78;--head:"Bricolage Grotesque",system-ui,sans-serif;--body:"Figtree",system-ui,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.62 var(--body)}

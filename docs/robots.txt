@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://walkthedinosaur.github.io/pointy-nose/sitemap.xml
+Sitemap: https://walkthedinosaur.github.io/pointy-face/sitemap.xml

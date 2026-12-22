@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build Pointy Nose: content/*.html (front-matter, ---, body) -> docs/ (served by GitHub Pages).
+"""Build Pointy Face: content/*.html (front-matter, ---, body) -> docs/ (served by GitHub Pages).
 Same content format as the sister sites. Photos: write [[img:<unsplash id>|alt text]] on its own line.
 Shop links: {{amazon:search terms|Label}} or {{awin:<advertiser id>|<url>|Label}} – never raw links.
 Guides dated in the future are held back until a build on/after that date (GitHub Action rebuilds daily)."""
@@ -8,15 +8,15 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 ROOT = Path(__file__).parent; CONTENT = ROOT / "content"; OUT = ROOT / "docs"
 # ---- Brand config ----
-BRAND = "Pointy Nose"; DOMAIN = "pointynose.co.uk"
-DOMAIN_LIVE = False      # True once the domain is bought and DNS is set: writes CNAME, drops the /pointy-nose path
+BRAND = "Pointy Face"; DOMAIN = "pointyface.co.uk"
+DOMAIN_LIVE = False      # True once the domain is bought and DNS is set: writes CNAME, drops the /pointy-face path
 TAGLINE = "Coats, collars and gifts for whippets, greyhounds and their people"
 AMAZON_TAG = "pointynose-21"   # created 22 Dec 2026 on the shared Associates account
 AWIN_PUBLISHER = "3120264"
 GOATCOUNTER = ""; INSTAGRAM = ""; PINTEREST = ""; PIN_VERIFY = ""   # fill in when each account exists
 # ----------------------
-BASE = "" if DOMAIN_LIVE else "/pointy-nose"
-SITE = f"https://{DOMAIN}" if DOMAIN_LIVE else "https://walkthedinosaur.github.io/pointy-nose"
+BASE = "" if DOMAIN_LIVE else "/pointy-face"
+SITE = f"https://{DOMAIN}" if DOMAIN_LIVE else "https://walkthedinosaur.github.io/pointy-face"
 LOGO = (ROOT / "static/logo.svg").read_text()
 esc = html.escape
 BORDERED = {"1549137942-36b74e670f12"}   # photos with a white frame: zoom past it
