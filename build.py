@@ -13,7 +13,7 @@ DOMAIN_LIVE = True       # pointyface.co.uk bought 22 Dec 2026 (Cloudflare, DNS 
 TAGLINE = "Coats, collars and gifts for whippets, greyhounds and their people"
 AMAZON_TAG = "pointynose-21"   # created 22 Dec 2026 on the shared Associates account
 AWIN_PUBLISHER = "3120264"
-GOATCOUNTER = "pointyface"; INSTAGRAM = ""; PINTEREST = ""; PIN_VERIFY = ""   # fill in when each account exists
+GOATCOUNTER = "pointyface"; INSTAGRAM = ""; PINTEREST = ""; PIN_VERIFY = ""; BING_VERIFY = "60B8C9F50EE4570F7852DD110FA2BD3E"   # fill in when each account exists
 # ----------------------
 BASE = "" if DOMAIN_LIVE else "/pointy-face"
 SITE = f"https://{DOMAIN}" if DOMAIN_LIVE else "https://walkthedinosaur.github.io/pointy-face"
@@ -47,7 +47,7 @@ def page(g, inner):
     out = f"""<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(t)}</title><meta name="description" content="{esc(g['description'])}">
-{f'<meta name="p:domain_verify" content="{PIN_VERIFY}">' if PIN_VERIFY else ''}<link rel="canonical" href="{SITE}{g['url']}">
+{f'<meta name="p:domain_verify" content="{PIN_VERIFY}">' if PIN_VERIFY else ''}{f'<meta name="msvalidate.01" content="{BING_VERIFY}">' if BING_VERIFY else ''}<link rel="canonical" href="{SITE}{g['url']}">
 <meta property="og:title" content="{esc(g['title'])}"><meta property="og:description" content="{esc(g['description'])}"><meta property="og:type" content="{'article' if g['kind']=='guide' else 'website'}"><meta property="og:url" content="{SITE}{g['url']}"><meta property="og:image" content="{photo(g.get('hero','1639117839026-3c58d7877fd6'))}">
 {jsonld(g)}<link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Figtree:wght@400;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="/style.css"></head>
