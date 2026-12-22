@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).parent; CONTENT = ROOT / "content"; OUT = ROOT / "docs"
 # ---- Brand config ----
 BRAND = "Pointy Face"; DOMAIN = "pointyface.co.uk"
-DOMAIN_LIVE = False      # True once the domain is bought and DNS is set: writes CNAME, drops the /pointy-face path
+DOMAIN_LIVE = True       # pointyface.co.uk bought 22 Dec 2026 (Cloudflare, DNS only); writes docs/CNAME
 TAGLINE = "Coats, collars and gifts for whippets, greyhounds and their people"
 AMAZON_TAG = "pointynose-21"   # created 22 Dec 2026 on the shared Associates account
 AWIN_PUBLISHER = "3120264"
