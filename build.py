@@ -13,7 +13,7 @@ DOMAIN_LIVE = True       # pointyface.co.uk bought 22 Dec 2026 (Cloudflare, DNS 
 TAGLINE = "Coats, collars and gifts for whippets, greyhounds and their people"
 AMAZON_TAG = "pointynose-21"   # created 22 Dec 2026 on the shared Associates account
 AWIN_PUBLISHER = "3120264"
-GOATCOUNTER = ""; INSTAGRAM = ""; PINTEREST = ""; PIN_VERIFY = ""   # fill in when each account exists
+GOATCOUNTER = "pointyface"; INSTAGRAM = ""; PINTEREST = ""; PIN_VERIFY = ""   # fill in when each account exists
 # ----------------------
 BASE = "" if DOMAIN_LIVE else "/pointy-face"
 SITE = f"https://{DOMAIN}" if DOMAIN_LIVE else "https://walkthedinosaur.github.io/pointy-face"
