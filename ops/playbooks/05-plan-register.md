@@ -10,4 +10,4 @@
 | P-07 | Pinterest/Instagram: decide only once there are visits to build on | CEO proposes | Feb 2027 | OPEN |
 | P-08 | Own product idea (e.g. original whippet mug/T-shirt design, print on demand) with costs and evidence | CEO | 31 Jan 2027 | OPEN |
 | P-09 | Keep/park evidence pack | CEO | 29 Mar 2027 | OPEN |
-| P-10 | https://www.pointyface.co.uk not yet on the certificate (www DNS record is correct; GitHub had not seen it on 22 Dec). Recheck; if still failing, Dylan + Claude re-save the custom domain in GitHub Pages settings | CEO | Thu 24 Dec 2026 | OPEN |
+| P-10 | https://www.pointyface.co.uk not yet on the certificate (www DNS record is correct; GitHub had not seen it on 22 Dec). Recheck; if still failing, Dylan + Claude re-save the custom domain in GitHub Pages settings | CEO | Thu 24 Dec 2026 | DONE 22 Dec 2026 – www redirects to https://pointyface.co.uk |
