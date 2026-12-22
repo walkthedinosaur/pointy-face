@@ -1,0 +1,32 @@
+/* Pointy Nose – moorland look: heather ink, collar teal, fawn. Bricolage Grotesque + Figtree. */
+:root{--ink:#2a2033;--soft:#5d5368;--paper:#f3f3f7;--card:#fff;--line:#dcd9e4;--teal:#0f5f5b;--teal2:#d5e9e6;--fawn:#f0d9b5;--heather:#7b4a78;--head:"Bricolage Grotesque",system-ui,sans-serif;--body:"Figtree",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.62 var(--body)}
+img{max-width:100%;height:auto;display:block}a{color:var(--teal);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid var(--heather);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}.narrow{max-width:720px;margin:0 auto;padding:48px 20px 72px}.narrow h1{font-size:clamp(34px,6vw,52px);margin:0 0 20px}
+.site-header{background:var(--card);border-bottom:1px solid var(--line)}.site-header .wrap{display:flex;align-items:center;gap:28px;min-height:72px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:12px;font:800 24px/1 var(--head);letter-spacing:-.03em;color:var(--ink);text-decoration:none}.brand svg{width:42px;height:42px}
+.nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;padding:8px 0}.nav a:hover{text-decoration:underline}
+.hero-home{display:grid;grid-template-columns:5fr 7fr;background:var(--teal);color:#fff}
+.hero-home .txt{padding:clamp(36px,6vw,88px) clamp(20px,4vw,56px);align-self:center;justify-self:end;max-width:600px}
+.hero-home h1{font-size:clamp(42px,5.6vw,76px);line-height:.98;margin:0 0 20px}.hero-home p{font-size:19px;color:#e2efed;margin:0 0 28px;max-width:44ch}
+.hero-home img{width:100%;height:100%;min-height:340px;max-height:660px;object-fit:cover}
+.btn{display:inline-block;background:var(--fawn);color:var(--ink);font-weight:700;padding:13px 22px;border-radius:12px;text-decoration:none}.btn:hover{background:#f8e7cb}
+.shop{padding-top:56px}.sec{font-size:clamp(28px,4vw,40px);margin:0 0 22px}
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.tile{color:var(--ink);text-decoration:none;font:700 19px/1.2 var(--head)}.tile img{aspect-ratio:4/5;object-fit:cover;border-radius:14px;margin-bottom:10px;width:100%}.tile:hover{color:var(--teal);text-decoration:underline}
+#guides{padding-top:64px;padding-bottom:72px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.chip{font:600 16px var(--body);border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 16px;cursor:pointer}.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:var(--card);border-radius:16px;overflow:hidden;color:var(--ink);text-decoration:none;border:1px solid var(--line);display:flex;flex-direction:column}.card img{aspect-ratio:3/2;object-fit:cover;width:100%}.card div{padding:18px 20px 22px}.card small{color:var(--heather);font-weight:700;font-size:15px}.card h3{font-size:22px;margin:6px 0 8px}.card p{margin:0;color:var(--soft);font-size:16px;line-height:1.5}.card:hover h3{color:var(--teal);text-decoration:underline}
+.measure{background:var(--fawn)}.measure .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding-top:56px;padding-bottom:56px}.measure img{border-radius:18px;aspect-ratio:3/2;object-fit:cover;width:100%}.measure h2{font-size:clamp(28px,4vw,42px);margin:0 0 12px}.measure .btn{background:var(--ink);color:#fff}
+.guide-head{background:var(--teal);color:#fff}.guide-head .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding-top:44px;padding-bottom:44px}.guide-head h1{font-size:clamp(34px,4.6vw,56px);margin:0 0 16px}.guide-head p{margin:0 0 14px;color:#e2efed}.guide-head a{color:#fff}.guide-head .disclosure{font-size:15px}.guide-head img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.guide-body{max-width:740px;margin:0 auto;padding:40px 20px 72px}.guide-body h2{font-size:32px;margin:48px 0 14px}.guide-body h3{font-size:22px;margin:28px 0 8px}.meta{color:var(--soft);font-size:16px}.lead{font-size:20px}
+.section-img{object-position:center 30%;border-radius:14px;width:100%;aspect-ratio:16/9;object-fit:cover;margin:8px 0 20px}
+.tablewrap{overflow-x:auto;margin:20px 0}table{border-collapse:collapse;width:100%;background:var(--card);font-size:16px;font-variant-numeric:tabular-nums}th,td{text-align:left;vertical-align:top;padding:11px 14px;border:1px solid var(--line)}th{background:var(--teal2)}
+.shoplist{list-style:none;padding:0;display:grid;gap:10px}.shoplist a{display:block;background:var(--teal);color:#fff;font-weight:700;padding:13px 18px;border-radius:12px;text-decoration:none}.shoplist a:hover{background:#0b4a47}
+.tip{background:var(--fawn);padding:18px 22px;border-radius:14px;margin:26px 0}.sources{font-size:16px;color:var(--soft)}
+.related{border-top:1px solid var(--line);margin-top:56px}.related ul{list-style:none;padding:0;display:grid;gap:14px}.related a{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;font-weight:700;color:var(--ink)}.related img{border-radius:10px;aspect-ratio:3/2;object-fit:cover}
+.linklist{list-style:none;padding:0;display:grid;gap:12px}.linklist a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 18px;font-weight:700;color:var(--ink);text-decoration:none}
+.site-footer{background:var(--ink);color:#d3ccdd;font-size:16px;padding:36px 0}.site-footer .wrap{display:flex;gap:28px;justify-content:space-between;flex-wrap:wrap}.site-footer nav{display:flex;gap:18px;flex-wrap:wrap}.site-footer a{color:#fff}
+@media(max-width:900px){.hero-home,.measure .wrap,.guide-head .wrap{grid-template-columns:1fr}.hero-home img{order:-1;max-height:400px}.hero-home .txt{justify-self:start}.tiles{grid-template-columns:repeat(2,1fr)}.tile:last-child{grid-column:span 2}.tile:last-child img{aspect-ratio:16/9}.grid{grid-template-columns:repeat(2,1fr)}.nav{margin-left:0}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.nav{gap:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
