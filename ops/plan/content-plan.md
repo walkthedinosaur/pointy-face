@@ -1,7 +1,7 @@
 # Content plan (order is judgement, no search data yet)
 Live 22 Dec 2026: best coats · coat size guide · jumpers and pyjamas · snoods · collars · mugs/cushions/gifts · needs a coat? · new-dog kit list
 Next:
-1. [ ] Italian greyhound coats and jumpers (sizes nobody stocks)
+1. [x] Italian greyhound coats and jumpers – published 27 Dec 2026
 2. [ ] Lurcher and saluki coats: sizing in-between shapes
 3. [ ] January sales: sighthound coats worth waiting for
 4. [ ] Whippet mugs compared (gift intent, before Mother's Day 7 Mar 2027 – verify date)
