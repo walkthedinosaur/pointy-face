@@ -84,8 +84,12 @@ def main():
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{g['url']}</loc>" + (f"<lastmod>{g.get('updated', g['date'])}</lastmod>" if g.get("date") else "") + "</url>\n" for g in items) + "</urlset>\n")
     print(f"Built {len(items)} pages ({len(guides)} guides)"); check()
 def check():
-    """Fails the build on broken internal links, untagged shop links, missing disclosures or sister-brand names."""
-    bad = []
+    """Fails the build on broken internal links, untagged shop links, missing disclosures, repeated lead photos or sister-brand names."""
+    bad = []; heroes = {}
+    for p in sorted((CONTENT / "guides").glob("*.html")):
+        m = re.search(r"^hero: *(\S+)", p.read_text(), re.M)
+        if m and m[1] in heroes: bad.append(f"{p.name}: lead photo already used by {heroes[m[1]]}; pick another with tools/photos.py")
+        elif m: heroes[m[1]] = p.name
     for p in OUT.rglob("*.html"):
         t = p.read_text(); r = p.relative_to(OUT)
         if re.search(r"\{\{|\[\[img", t): bad.append(f"{r}: unreplaced shortcode")

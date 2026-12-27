@@ -16,6 +16,8 @@ Site #4 in Dylan's portfolio, built 22 Dec 2026 on the sister sites' model. This
 content/guides/<slug>.html: front-matter (title, seo_title, description, kind: guide, label, order, hero, hero_alt, date, optional updated), `---`, body. Labels in use: Coats and jumpers · Snoods and collars · Sizing and care · Gifts.
 - Shop links only via {{amazon:search|Label}} or {{awin:id|url|Label}}, inside <ul class="shoplist">. Every guide needs at least one; build.py adds the Ad label.
 - Photos: [[img:<unsplash id>|alt]]. Free Unsplash licence only, never Unsplash+, and LOOK at each one: it must really be a sighthound. No brand or retailer product photos.
+- Choosing photos: run `python3 tools/photos.py <topic>` and use unused ones from ops/photo-bank.md. Do NOT search Unsplash from the shell; it refuses. Every guide needs its own lead photo (build.py fails on a repeat), and new guides should not reuse section photos either.
+- Refilling: when the tool says LOW, use the web page tool (WebFetch, not curl) on `https://unsplash.com/s/photos/<word>?license=free` and ask for every images.unsplash.com photo id with its description. Skip plus.unsplash.com and "premium" photos. Download each candidate from images.unsplash.com, LOOK at it, and add the good ones to the bank, about 20 at a time. Mug and gift photos need not show a dog. This never needs Dylan.
 - Sources list at the end. Prices and sizes only from a page opened that day, dated. Never claim testing. Never invent reviews, quotes or numbers; write "not verified".
 - Welfare: PDSA, Blue Cross, Dogs Trust, RSPCA or a vet body only. No diagnosis or dosing; "call your vet".
 - Never copy a known character, artwork or brand design.
